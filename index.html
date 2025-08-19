@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sriya.AI — From Downtime to Uptime</title>
+  <meta name="description" content="Predict equipment failures before they happen. Sriya’s Large Numerical Models (LNMs) and SXI turn multi‑dimensional signals into a 2‑D decision — delivering 97% accuracy and 0.95 AUC in predictive maintenance." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    html, body { font-family: Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, 'Helvetica Neue', Arial, 'Noto Sans', 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol'; }
+    .accent { background: linear-gradient(135deg, #1e3a8a 0%, #1d4ed8 40%, #0ea5e9 100%); }
+    .accent-soft { background: radial-gradient(900px 450px at 10% -20%, rgba(99,102,241,.25), transparent), radial-gradient(700px 350px at 90% 120%, rgba(14,165,233,.25), transparent); }
+    .shadow-soft { box-shadow: 0 10px 30px rgba(2,6,23,.12); }
+    .reveal { opacity: 0; transform: translateY(18px); transition: opacity .6s ease, transform .6s ease; }
+    .reveal.in { opacity: 1; transform: translateY(0); }
+    .lift { transition: transform .25s ease, box-shadow .25s ease; }
+    .lift:hover { transform: translateY(-4px); box-shadow: 0 12px 28px rgba(2,6,23,.12); }
+    .stat { font-variant-numeric: tabular-nums; }
+    .rail { position: sticky; top: 84px; }
+    .divider { height: 1px; background: linear-gradient(90deg, transparent, rgba(2,6,23,.15), transparent); }
+    .pill { border: 1px solid rgba(2,6,23,.1); }
+    .hero-cut { clip-path: polygon(0 0, 100% 0, 100% 88%, 0 100%); }
+    code { background: #f8fafc; padding: 0.15rem 0.35rem; border-radius: 0.375rem; border: 1px solid #e2e8f0; }
+  </style>
+</head>
+<body class="bg-white text-slate-900">
+  <header class="accent text-white hero-cut">
+    <div class="accent-soft">
+      <div class="max-w-7xl mx-auto px-6 py-6 flex items-center justify-between">
+        <div class="flex items-center gap-3">
+          <div class="h-9 w-9 rounded-xl bg-white/10 flex items-center justify-center ring-1 ring-white/20">
+            <span class="text-lg font-extrabold tracking-tight">S</span>
+          </div>
+          <span class="font-semibold tracking-wide">SRIYA.AI</span>
+        </div>
+        <nav class="hidden md:flex items-center gap-2 text-sm">
+          <a href="#problem" class="px-3 py-1.5 rounded-full ring-1 ring-white/30 hover:bg-white/10">Problem</a>
+          <a href="#solution" class="px-3 py-1.5 rounded-full ring-1 ring-white/30 hover:bg-white/10">Solution</a>
+          <a href="#how" class="px-3 py-1.5 rounded-full ring-1 ring-white/30 hover:bg-white/10">How It Works</a>
+          <a href="#proof" class="px-3 py-1.5 rounded-full ring-1 ring-white/30 hover:bg-white/10">Proof</a>
+          <a href="#cta" class="px-3 py-1.5 rounded-full ring-1 ring-white/30 hover:bg-white/10">Start</a>
+        </nav>
+      </div>
+      <section class="max-w-7xl mx-auto px-6 pb-20 pt-8">
+        <div class="grid lg:grid-cols-12 gap-10 items-center">
+          <div class="lg:col-span-7 reveal">
+            <h1 class="text-4xl sm:text-5xl font-extrabold leading-tight">From Downtime to Uptime</h1>
+            <p class="mt-3 text-lg/8 text-white/90">Predict failures before they happen. <span class="font-semibold">Converts multi‑dimensional problem into a 2‑dimensional solution</span> — an SXI score against a business threshold.</p>
+            <div class="mt-6 flex flex-wrap gap-3">
+              <a href="#cta" class="inline-flex items-center rounded-xl bg-white px-5 py-3 text-slate-900 font-semibold shadow-soft hover:opacity-90">Start a Pilot</a>
+              <a href="#proof" class="inline-flex items-center rounded-xl px-5 py-3 ring-1 ring-white/30 text-white font-semibold hover:bg-white/10">See the Proof</a>
+            </div>
+            <p class="mt-4 text-sm text-white/70">CPU‑friendly. Explainable. Built for plant‑floor reality.</p>
+          </div>
+          <div class="lg:col-span-5 reveal">
+            <div class="grid grid-cols-3 gap-4">
+              <div class="rounded-xl bg-white/10 p-4 ring-1 ring-white/10">
+                <div class="text-xs text-white/80">Accuracy</div>
+                <div class="text-2xl font-extrabold stat" data-count="97">0</div>
+                <div class="text-[11px] text-white/70">% (Predictive Maintenance)</div>
+              </div>
+              <div class="rounded-xl bg-white/10 p-4 ring-1 ring-white/10">
+                <div class="text-xs text-white/80">AUC</div>
+                <div class="text-2xl font-extrabold">0.95</div>
+                <div class="text-[11px] text-white/70">separation</div>
+              </div>
+              <div class="rounded-xl bg-white/10 p-4 ring-1 ring-white/10">
+                <div class="text-xs text-white/80">Correlation</div>
+                <div class="text-2xl font-extrabold stat" data-count="0.91" data-suffix="">0</div>
+                <div class="text-[11px] text-white/70">SXI ↔ tool use</div>
+              </div>
+            </div>
+            <p class="mt-3 text-[11px] leading-5 text-white/70">Metrics from Sriya Industrials studies; validate on your machinery and cycles.</p>
+          </div>
+        </div>
+      </section>
+    </div>
+  </header>
+
+  <main class="max-w-7xl mx-auto px-6 py-14">
+    <div class="grid lg:grid-cols-12 gap-10">
+      <aside class="lg:col-span-3">
+        <div class="rail hidden lg:block">
+          <div class="rounded-2xl p-5 shadow-soft ring-1 ring-slate-200 bg-white">
+            <div class="text-sm font-semibold text-slate-700">Navigate</div>
+            <ul class="mt-2 text-sm text-slate-700 space-y-2">
+              <li><a class="underline" href="#problem">Problem</a></li>
+              <li><a class="underline" href="#solution">Solution</a></li>
+              <li><a class="underline" href="#how">How it works</a></li>
+              <li><a class="underline" href="#proof">Proof</a></li>
+              <li><a class="underline" href="#cta">Start</a></li>
+            </ul>
+          </div>
+          <div class="mt-4 rounded-2xl p-5 shadow-soft ring-1 ring-slate-200 bg-white">
+            <div class="text-sm font-semibold text-slate-700">Plant snapshot</div>
+            <ul class="mt-2 text-sm text-slate-600 space-y-2">
+              <li>CPU‑friendly deployment</li>
+              <li>Explainable thresholds & trees</li>
+              <li>Line‑by‑line recommendations</li>
+            </ul>
+          </div>
+        </div>
+      </aside>
+
+      <div class="lg:col-span-9 space-y-12">
+        <section id="problem" class="reveal">
+          <h2 class="text-2xl sm:text-3xl font-bold tracking-tight">The Problem</h2>
+          <p class="mt-2 text-slate-600">Unexpected failures stall production, waste labor, and blow delivery windows. Traditional sensor ML drifts, rule engines miss edge cases, and GPU stacks don’t pencil out for daily ops.</p>
+          <div class="mt-6 grid md:grid-cols-3 gap-4">
+            <div class="rounded-2xl p-5 shadow-soft ring-1 ring-slate-200 bg-white">
+              <div class="text-sm font-semibold text-slate-700">What’s at stake</div>
+              <ul class="mt-2 text-sm text-slate-600 space-y-2 list-disc pl-4">
+                <li>Unplanned downtime & maintenance overruns</li>
+                <li>Quality slippage & missed OTIF</li>
+                <li>Inventory & WIP pile‑ups</li>
+              </ul>
+            </div>
+            <div class="rounded-2xl p-5 shadow-soft ring-1 ring-slate-200 bg-white">
+              <div class="text-sm font-semibold text-slate-700">Where tools break</div>
+              <ul class="mt-2 text-sm text-slate-600 space-y-2 list-disc pl-4">
+                <li>Black‑box scores, no levers</li>
+                <li>Static thresholds on dynamic lines</li>
+                <li>GPU cost & latency at scale</li>
+              </ul>
+            </div>
+            <div class="rounded-2xl p-5 shadow-soft ring-1 ring-slate-200 bg-white">
+              <div class="text-sm font-semibold text-slate-700">What good looks like</div>
+              <ul class="mt-2 text-sm text-slate-600 space-y-2 list-disc pl-4">
+                <li>Weeks‑ahead failure alerts</li>
+                <li>Clear “do now vs defer” rules</li>
+                <li>CPU‑first economics</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <div class="divider"></div>
+
+        <section id="solution" class="reveal">
+          <h2 class="text-2xl sm:text-3xl font-bold tracking-tight">The Sriya Solution</h2>
+          <p class="mt-2 text-slate-600">Sriya’s <strong>Large Numerical Models (LNMs)</strong> and the <strong>Sriya Expert Index (SXI)</strong> reduce complexity to a single score that tracks outcomes, so planners act on <em>one</em> dial instead of hundreds.</p>
+          <div class="mt-5 grid md:grid-cols-3 gap-4">
+            <div class="rounded-2xl p-5 shadow-soft ring-1 ring-slate-200 bg-white">
+              <div class="text-sm font-semibold text-slate-700">Simplify</div>
+              <p class="mt-1 text-sm text-slate-600">SXI fuses 5–10 models → one score with R² &gt; 0.95 to outcomes.</p>
+            </div>
+            <div class="rounded-2xl p-5 shadow-soft ring-1 ring-slate-200 bg-white">
+              <div class="text-sm font-semibold text-slate-700">Explain</div>
+              <p class="mt-1 text-sm text-slate-600">Decision trees show top drivers and the action lever.</p>
+            </div>
+            <div class="rounded-2xl p-5 shadow-soft ring-1 ring-slate-200 bg-white">
+              <div class="text-sm font-semibold text-slate-700">Execute</div>
+              <p class="mt-1 text-sm text-slate-600">Turn risk into work orders, spares, and line balancing.</p>
+            </div>
+          </div>
+        </section>
+
+        <div class="divider"></div>
+
+        <section id="how" class="reveal">
+          <h2 class="text-2xl sm:text-3xl font-bold tracking-tight">How it works</h2>
+          <div class="mt-6 grid md:grid-cols-2 gap-4">
+            <div class="rounded-2xl p-5 shadow-soft ring-1 ring-slate-200 bg-white">
+              <ol class="text-sm text-slate-700 list-decimal pl-5 space-y-2">
+                <li><strong>Unify signals.</strong> Join telemetry, tool time, torque, orders, quality.</li>
+                <li><strong>Compute SXI.</strong> Ensemble → one score per asset/line, risk‑banded.</li>
+                <li><strong>Map actions.</strong> Trees translate features to work orders & spare picks.</li>
+                <li><strong>Close loop.</strong> Weekly tuning by cost, risk, and uptime.</li>
+              </ol>
+            </div>
+            <div class="rounded-2xl p-5 shadow-soft ring-1 ring-slate-200 bg-white">
+              <div class="grid grid-cols-3 gap-3">
+                <div class="rounded-xl bg-slate-50 p-4 ring-1 ring-slate-200 text-center">
+                  <div class="text-xs text-slate-600">Accuracy</div>
+                  <div class="text-2xl font-extrabold stat" data-count="97">0</div>
+                  <div class="text-[11px] text-slate-600">%</div>
+                </div>
+                <div class="rounded-xl bg-slate-50 p-4 ring-1 ring-slate-200 text-center">
+                  <div class="text-xs text-slate-600">Precision</div>
+                  <div class="text-2xl font-extrabold stat" data-count="92.5">0</div>
+                  <div class="text-[11px] text-slate-600">%</div>
+                </div>
+                <div class="rounded-xl bg-slate-50 p-4 ring-1 ring-slate-200 text-center">
+                  <div class="text-xs text-slate-600">AUC</div>
+                  <div class="text-2xl font-extrabold">0.95</div>
+                  <div class="text-[11px] text-slate-600">ROC</div>
+                </div>
+              </div>
+              <p class="mt-2 text-[11px] text-slate-500">Metrics from Sriya Industrials studies.</p>
+            </div>
+          </div>
+        </section>
+
+        <div class="divider"></div>
+
+        <section id="playbooks" class="reveal">
+          <h2 class="text-2xl sm:text-3xl font-bold tracking-tight">Maintenance playbooks</h2>
+          <div class="mt-5 grid md:grid-cols-3 gap-4">
+            <div class="rounded-2xl p-5 shadow-soft ring-1 ring-slate-200 bg-white">
+              <div class="text-sm font-semibold text-slate-700">Band A — High risk</div>
+              <p class="mt-1 text-sm text-slate-600">If <code>Prob(TWF)</code> &gt; 0.5 → <strong>increase tool time</strong>, advance repair. Pull spares now.</p>
+            </div>
+            <div class="rounded-2xl p-5 shadow-soft ring-1 ring-slate-200 bg-white">
+              <div class="text-sm font-semibold text-slate-700">Band B — Medium risk</div>
+              <p class="mt-1 text-sm text-slate-600">If <code>torque_num</code> &lt; 16.9 → <strong>reduce tool time</strong>, recalibrate, inspect.</p>
+            </div>
+            <div class="rounded-2xl p-5 shadow-soft ring-1 ring-slate-200 bg-white">
+              <div class="text-sm font-semibold text-slate-700">Band C — Low risk</div>
+              <p class="mt-1 text-sm text-slate-600">Monitor; schedule at regular intervals. Focus on throughput & quality.</p>
+            </div>
+          </div>
+        </section>
+
+        <div class="divider"></div>
+
+        <section id="proof" class="reveal">
+          <h2 class="text-2xl sm:text-3xl font-bold tracking-tight">Proof</h2>
+          <div class="mt-4 grid md:grid-cols-2 gap-4">
+            <div class="rounded-2xl p-6 shadow-soft ring-1 ring-slate-200 bg-white">
+              <h3 class="text-sm font-semibold text-slate-700">Predictive Maintenance Results</h3>
+              <ul class="mt-2 text-sm text-slate-700 space-y-2 list-disc pl-4">
+                <li>Accuracy: <strong>97%</strong></li>
+                <li>Precision: <strong>92.5%</strong></li>
+                <li>AUC: <strong>0.95</strong></li>
+                <li>Correlation SXI → tool use: <strong>0.91</strong> (negative direction)</li>
+              </ul>
+              <p class="mt-2 text:[11px] text-slate-500">Validate on your asset mix; we’ll tune thresholds & costs.</p>
+            </div>
+            <div class="rounded-2xl p-6 shadow-soft ring-1 ring-slate-200 bg-white">
+              <h3 class="text-sm font-semibold text-slate-700">Production Uplift (Related)</h3>
+              <ul class="mt-2 text-sm text-slate-700 space-y-2 list-disc pl-4">
+                <li>When SXI &gt; 3.4, high‑production rate observed (~9.16%).</li>
+                <li>Use SXI to coordinate orders and maintenance windows.</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <section id="faq" class="reveal">
+          <h2 class="text-2xl sm:text-3xl font-bold tracking-tight">FAQ</h2>
+          <div class="mt-6 grid md:grid-cols-2 gap-4">
+            <details class="rounded-2xl p-5 shadow-soft ring-1 ring-slate-200 bg-white">
+              <summary class="font-semibold cursor-pointer">Do you need GPUs?</summary>
+              <p class="mt-2 text-sm text-slate-600">No. LNMs and SXI run efficiently on CPUs for daily plant operations.</p>
+            </details>
+            <details class="rounded-2xl p-5 shadow-soft ring-1 ring-slate-200 bg-white">
+              <summary class="font-semibold cursor-pointer">Explainability?</summary>
+              <p class="mt-2 text-sm text-slate-600">Thresholds and decision trees expose drivers and actions per asset/line.</p>
+            </details>
+            <details class="rounded-2xl p-5 shadow-soft ring-1 ring-slate-200 bg-white">
+              <summary class="font-semibold cursor-pointer">How fast is a pilot?</summary>
+              <p class="mt-2 text-sm text-slate-600">Days, using representative telemetry and orders tables; sandbox shows lift.</p>
+            </details>
+            <details class="rounded-2xl p-5 shadow-soft ring-1 ring-slate-200 bg-white">
+              <summary class="font-semibold cursor-pointer">Data privacy?</summary>
+              <p class="mt-2 text-sm text-slate-600">Structured, numeric data only; scoped access with on‑prem or private cloud.</p>
+            </details>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <section id="cta" class="accent text-white">
+    <div class="max-w-7xl mx-auto px-6 py-14">
+      <div class="grid md:grid-cols-12 gap-10 items-center">
+        <div class="md:col-span-8 reveal">
+          <h2 class="text-3xl font-extrabold">Ready to eliminate unplanned downtime?</h2>
+          <p class="mt-2 text-white/85">Run a blind pilot on last quarter’s data. We’ll compute SXI, tune the playbooks, and show uplift.</p>
+        </div>
+        <div class="md:col-span-4 reveal">
+          <div class="flex flex-wrap gap-3">
+            <a href="mailto:sk@sriyaai.com?subject=Sriya%20Predictive%20Maintenance%20Pilot" class="inline-flex items-center rounded-xl bg-white px-5 py-3 text-slate-900 font-semibold shadow-soft hover:opacity-90">Start a Pilot</a>
+            <a href="https://sriya.ai" target="_blank" rel="noopener" class="inline-flex items-center rounded-xl px-5 py-3 ring-1 ring-white/30 text-white font-semibold hover:bg-white/10">Learn More</a>
+          </div>
+          <p class="mt-2 text-[11px] text-white/70">Privacy‑first. CPU‑efficient. Explainable.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="bg-slate-950 text-white">
+    <div class="max-w-7xl mx-auto px-6 py-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div class="text-sm text-white/70">© 2025 Sriya.AI — Predictive Maintenance Microsite</div>
+      <div class="text-sm text-white/70">LNMs · SXI · Uptime</div>
+    </div>
+  </footer>
+
+  <script>
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('in'); });
+    }, { threshold: 0.15 });
+    document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+    function animateCount(el) {
+      const target = parseFloat(el.dataset.count || "0");
+      const sfx = el.dataset.suffix || "%";
+      let start = 0; const dur = 1200; const t0 = performance.now();
+      function frame(t){ const p = Math.min(1, (t - t0) / dur);
+        const val = (start + (target - start) * p).toFixed(2);
+        el.textContent = val + sfx; if (p < 1) requestAnimationFrame(frame);
+      } requestAnimationFrame(frame);
+    }
+    const statObserver = new IntersectionObserver((entries)=>{
+      entries.forEach(e=>{ if (e.isIntersecting){ animateCount(e.target); statObserver.unobserve(e.target); } });
+    }, { threshold: 0.6 });
+    document.querySelectorAll('.stat').forEach(el => statObserver.observe(el));
+  </script>
+</body>
+</html>
